@@ -11,7 +11,7 @@ const bookingRoutes = require('./routes/bookingRoutes');
 const app = express();
 
 app.use(cors({
-  origin:'https://booking-system-six-rouge.vercel.app'
+  origin: 'https://booking-system-six-rouge.vercel.app'
   }));
 app.use(express.json());
 
