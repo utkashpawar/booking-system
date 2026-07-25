@@ -12,7 +12,9 @@ const Navbar = () => {
 
   return (
     <nav className="navbar">
-      <h2>BookMySlot</h2>
+      <Link to="/" style={{ textDecoration: 'none' }}>
+        <h2>BookMySlot</h2>
+      </Link>
       <div className="nav-links">
         {user ? (
           <>
