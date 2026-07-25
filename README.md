@@ -6,7 +6,7 @@ A full-stack web application that allows users to book appointments/slots for se
 and approve/reject bookings.
 
 ## Live Links
-- Frontend: https://booking-system-six-rouge.vercel.app/login
+- Frontend: https://booking-system-six-rouge.vercel.app
 - Backend API: https://booking-system-d5g1.onrender.com
 - GitHub Repo: https://github.com/utkashpawar/booking-system
 
