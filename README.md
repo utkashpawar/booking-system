@@ -9,7 +9,15 @@ and approve/reject bookings.
 - Frontend: https://booking-system-six-rouge.vercel.app
 - Backend API: https://booking-system-d5g1.onrender.com
 - GitHub Repo: https://github.com/utkashpawar/booking-system
+  
+## Demo Login
 
+You can use the following demo account to explore the application:
+
+- **Email:** Utkarshp@gmail.com
+- **Password:** Utk@1972
+
+> **Note:** These credentials are provided for demonstration and testing purposes only.
 ## Tech Stack
 - Frontend: React (Vite), React Router, Axios
 - Backend: Node.js, Express
